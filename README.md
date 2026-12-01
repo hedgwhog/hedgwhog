@@ -6,7 +6,7 @@ I work mostly on unusual static applications and ASCII related things. I like bu
 
 Looking for an on-site internship (Feb–June 2027) and open to relocating anywhere. Reach out [email](mailto:lucasbouwmeester@gmail.com) for related opportunities. 
 
-For all other inquires, you can contact me on this [email](mailto:hedgwhog@gmail.com).
+For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmail.com).
 
 
 ### Currently developing:
