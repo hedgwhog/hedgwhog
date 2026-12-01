@@ -11,7 +11,7 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 
 ### Currently developing:
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust).
-- **[PhotoStash](https://github.com/hedgwhog/project-mirage)** | Use PhotoStash to store your photos/videos, for a later download. 
+- **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store your photos/videos, for a later download. 
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
 
 ### Currently maintaining:
