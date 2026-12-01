@@ -11,13 +11,13 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 
 ### Currently developing:
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust).
-- **[LgDeck](https://github.com/hedgwhog/LgDeck)** | A flashcard application designed to learn your language of choice. 
 
 ### Currently maintaining:
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
 - **[Archive / The Library](https://github.com/hedgwhog/TheLibrary)** | A showcase of my applications in an interactive library.
 
 ### Finished developing:
+- **[LgDeck](https://github.com/hedgwhog/LgDeck)** | A flashcard application designed to learn your language of choice. 
 - **[Neocity-li](https://github.com/hedgwhog/Neocity-li)** | An evocative city inspired by the game "Stray".
 - **[Nen](https://github.com/hedgwhog/nen)** | Roll your own nen attribute from the manga/anime "HxH".
 - **[Cursor](https://github.com/hedgwhog/Cursor)** | Experiment with different cursor settings and feelings.
