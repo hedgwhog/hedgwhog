@@ -11,6 +11,7 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 
 ### Currently developing:
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust).
+- **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
 
 ### Currently maintaining:
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
