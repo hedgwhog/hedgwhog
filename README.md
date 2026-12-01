@@ -4,7 +4,7 @@ Feel free to call me hedge or hedgie, since it could be confusing how to pronoun
 
 I work mostly on unusual static applications and ASCII related things. I like building non-corporate designs, with a focus on UX. For me, the most important aspect of an application, is to give users a lovely experience.
 
-Looking for an on-site internship (Feb–June 2027) and open to relocating anywhere. Reach out [email](mailto:lucasbouwmeester@gmail.com) for related opportunities. 
+Looking for an on-site internship (Feb–June 2027) and open to relocating anywhere. Reach out this [email](mailto:lucasbouwmeester@gmail.com) for related opportunities. 
 
 For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmail.com).
 
@@ -16,9 +16,9 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 ### Currently maintaining:
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
 - **[Archive / The Library](https://github.com/hedgwhog/TheLibrary)** | A showcase of my applications in an interactive library.
+- **[LgDeck](https://github.com/hedgwhog/LgDeck)** | A flashcard application designed to learn your language of choice. 
 
 ### Finished developing:
-- **[LgDeck](https://github.com/hedgwhog/LgDeck)** | A flashcard application designed to learn your language of choice. 
 - **[Neocity-li](https://github.com/hedgwhog/Neocity-li)** | An evocative city inspired by the game "Stray".
 - **[Nen](https://github.com/hedgwhog/nen)** | Roll your own nen attribute from the manga/anime "HxH".
 - **[Cursor](https://github.com/hedgwhog/Cursor)** | Experiment with different cursor settings and feelings.
