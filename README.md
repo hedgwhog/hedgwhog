@@ -8,7 +8,7 @@ Looking for an on-site internship (Feb–June 2027) and open to relocating anywh
 
 For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmail.com).
 
-
+###### **I host (most) of my applications. Check the repo for the url.**
 ### Currently developing:
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust).
 - **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store your photos/videos, for a later download. 
