@@ -4,6 +4,8 @@ Feel free to call me hedge or hedgie, since it could be confusing how to pronoun
 
 I work mostly on unusual static applications and ASCII related things. I like building non-corporate designs, with a focus on UX. For me, the most important aspect of an application, is to give users a lovely experience.
 
+Studying Creative Software Development at Graphic Lyceum Rotterdam, in my senior year. 
+
 Looking for an on-site internship (Feb–June 2027) and open to relocating anywhere. Reach out this [email](mailto:lucasbouwmeester@gmail.com) for related opportunities. 
 
 For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmail.com).
