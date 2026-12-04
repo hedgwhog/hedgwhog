@@ -1,6 +1,8 @@
-## hi hi hi, I'm Hedgwhog
+<!-- ## hi hi hi, I'm Hedgwhog
 
-Feel free to call me hedge or hedgie, since it could be confusing how to pronounce my name. My name was originally a typo anyway. 
+Feel free to call me hedge or hedgie, since it could be confusing how to pronounce my name. My name was originally a typo anyway. -->
+
+Hi,
 
 I work mostly on unusual static applications and ASCII related things. I like building non-corporate designs, with a focus on UX. For me, the most important aspect of an application, is to give users a lovely experience.
 
