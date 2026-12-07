@@ -15,8 +15,9 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 ###### **I host (most) of my applications. Check the repo for the url.**
 ### Currently developing:
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust).
-- **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store your photos/videos, for a later download. 
+- **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store your photos/videos, for a later download.
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
+- **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. (I work on it once in a while)
 
 ### Currently maintaining:
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
@@ -29,6 +30,12 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[Cursor](https://github.com/hedgwhog/Cursor)** | Experiment with different cursor settings and feelings.
 - **[Zombie-Slayer-Shooter-5000](https://github.com/hedgwhog/Zombie-Slayer-Shooter-5000)** | A fun (but complicated) browser game developed during a Make-A-Thon.
 - **[Ikea Rooms](https://github.com/hedgwhog/Ikea-rooms)** | Play party games based of an Ikea with friends.
+
+### Miscellaneous:
+- **[Portfolio](https://github.com/hedgwhog/portfolio)** | My interactive unusual portfolio site focussed on discovering a story (unfinished & outdated).
+- **[ASCII Collection](https://github.com/hedgwhog/ASCII-collection)** | The ASCII art I created and used for my [portfolio](https://github.com/hedgwhog/portfolio).
+- **[Gachiakuta](https://github.com/hedgwhog/Gachiakuta)** | Frontend recreation of a concept idea for a fighting game (unfinished).
+- **[Azurae](https://github.com/hedgwhog/Azurae)** | Low effort page for a myth I wrote (unfinished).
 
 <p>
   <picture>
