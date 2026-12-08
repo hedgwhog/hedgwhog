@@ -15,11 +15,15 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 ###### **I host (most) of my applications. Check the repo for the url.**
 ### Currently developing:
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust). **Currently busy with designing and storywriting, that is why the repo is inactive lately.**
+<br><!-- langs:undercurrent --><img src="https://skillicons.dev/icons?i=js,html,css" height="24" alt="JavaScript, HTML, CSS"><!-- /langs --> &nbsp;<a href="https://undercurrent.hedgwhog.com"><img src="https://img.shields.io/badge/undercurrent.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24" alt="undercurrent.hedgwhog.com"></a>
 - **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store photos/videos/voice notes, for a later download. You can upload existing content, or make new ones with the *camera* feature.
+<br><!-- langs:PhotoStash --><img src="https://skillicons.dev/icons?i=php,js,css,scss" height="24" alt="PHP, JavaScript, CSS, SCSS"><!-- /langs --> &nbsp;<a href="https://photostash.hedgwhog.com"><img src="https://img.shields.io/badge/photostash.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24" alt="photostash.hedgwhog.com"></a>
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
 - **[2Morse](https://github.com/hedgwhog/2Morse)** | A small application where you can send messages in morse code to a forum, which is hidden by a *fake* notes app. Made so you can connect with others online in secret :).
+<br><!-- langs:2Morse --><img src="https://skillicons.dev/icons?i=rust,html" height="24" alt="Rust, HTML"><!-- /langs --> &nbsp;
 - **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon)
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. It does so by making weekly collages with the image you select, which get shared to your groupchat of choice. (I work on it once in a while)
+<br><!-- langs:LYMPY --><img src="https://skillicons.dev/icons?i=php,css,js" height="24" alt="PHP, CSS, JavaScript"><!-- /langs --> &nbsp;<a href="https://lypmy.hedgwhog.com.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24" alt="lypmy.hedgwhog.com"></a>
 
 ### Currently maintaining:
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
