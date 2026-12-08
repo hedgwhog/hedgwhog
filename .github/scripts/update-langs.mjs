@@ -1,6 +1,9 @@
 // Adds a row of language icons under every project in README.md.
 // Looks for list items like:  - **[Name](https://github.com/hedgwhog/repo)** | ...
 // and writes/refreshes one line directly below each of them.
+//
+// Only the part between <!-- langs:repo --> and <!-- /langs --> is generated.
+// Anything you put before or after it on that line (like a website link) is kept.
 
 import { readFile, writeFile } from "node:fs/promises";
 
@@ -26,37 +29,25 @@ const PROJECT_RE = new RegExp(
   `^- \\*\\*\\[[^\\]]+\\]\\(https://github\\.com/${OWNER}/([^)/#?]+)\\)\\*\\*`,
   "i",
 );
-const GENERATED_RE = /<!-- langs:([^ ]+) -->/;
+// prefix | repo | generated icons | suffix
+const GENERATED_RE = /^(.*?)<!-- langs:([^ ]+) -->(.*?)<!-- \/langs -->(.*)$/;
 
-async function api(path) {
+async function getLanguages(repo) {
   const headers = { Accept: "application/vnd.github+json" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const res = await fetch(`https://api.github.com/repos/${OWNER}/${path}`, { headers });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.json();
-}
-
-// Languages + the "Website" field from the repo's About section
-async function getRepo(repo) {
   try {
-    const [langs, info] = await Promise.all([api(`${repo}/languages`), api(repo)]);
-    return { langs, homepage: (info.homepage || "").trim() };
+    const res = await fetch(`https://api.github.com/repos/${OWNER}/${repo}/languages`, { headers });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return await res.json(); // e.g. { JavaScript: 12345, CSS: 2345 }
   } catch (err) {
-    console.warn(`! ${repo}: ${err.message} (keeping previous line)`);
+    console.warn(`! ${repo}: ${err.message} (keeping previous icons)`);
     return null;
   }
 }
 
-function buildLink(homepage) {
-  if (!homepage) return "";
-  const url = /^https?:\/\//i.test(homepage) ? homepage : `https://${homepage}`;
-  const label = url.replace(/^https?:\/\//i, "").replace(/\/$/, "");
-  return ` · <a href="${url}">${label}</a>`;
-}
-
-function buildLine(repo, { langs, homepage }) {
+function buildIcons(langs) {
   const total = Object.values(langs).reduce((a, b) => a + b, 0);
-  if (!total && !homepage) return null;
+  if (!total) return "";
 
   const used = Object.entries(langs)
     .sort((a, b) => b[1] - a[1])
@@ -71,35 +62,34 @@ function buildLine(repo, { langs, homepage }) {
     html += `<img src="https://skillicons.dev/icons?i=${iconIds.join(",")}" height="${ICON_HEIGHT}" alt="${used.join(", ")}">`;
   }
   if (noIcon.length) html += ` <sub>${noIcon.join(" · ")}</sub>`;
-  html += buildLink(homepage);
-  html = html.replace(/^ · /, ""); // no leading dot when there are no icons
-  if (!html) return null;
-
-  return `  <br><!-- langs:${repo} -->${html}<!-- /langs -->`;
+  return html;
 }
 
 const original = await readFile(README, "utf8");
 const lines = original.split("\n");
 
-// Remember the existing generated lines, so a failed API call keeps the old icons
+// Remember existing generated lines (with your own additions around the icons)
 const previous = {};
 for (const line of lines) {
   const m = line.match(GENERATED_RE);
-  if (m) previous[m[1].toLowerCase()] = line;
+  if (m) previous[m[2].toLowerCase()] = { prefix: m[1], icons: m[3], suffix: m[4] };
 }
 
 const out = [];
 for (const line of lines) {
-  if (GENERATED_RE.test(line)) continue; // drop old generated lines, re-add below
+  if (GENERATED_RE.test(line)) continue; // re-added below, right under its project
   out.push(line);
 
   const m = line.match(PROJECT_RE);
   if (!m) continue;
   const repo = m[1];
-  const data = await getRepo(repo);
-  const newLine = data ? buildLine(repo, data) : previous[repo.toLowerCase()];
-  if (newLine) out.push(newLine);
-  if (data) console.log(`✓ ${repo}: ${Object.keys(data.langs).join(", ")} ${data.homepage}`);
+  const old = previous[repo.toLowerCase()];
+  const langs = await getLanguages(repo);
+  const icons = langs ? buildIcons(langs) : old?.icons ?? "";
+  const prefix = old?.prefix ?? "  <br>";
+  const suffix = old?.suffix ?? "";
+  if (icons || suffix || old) out.push(`${prefix}<!-- langs:${repo} -->${icons}<!-- /langs -->${suffix}`);
+  if (langs) console.log(`✓ ${repo}: ${Object.keys(langs).join(", ")}`);
 }
 
 const updated = out.join("\n");
