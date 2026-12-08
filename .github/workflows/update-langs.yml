@@ -1,0 +1,35 @@
+name: Update project languages
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # every night
+  workflow_dispatch:        # "Run workflow" button in the Actions tab
+  push:
+    paths:
+      - README.md
+      - .github/scripts/update-langs.mjs
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Add language icons to README
+        run: node .github/scripts/update-langs.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --staged --quiet || (git commit -m "Update project languages" && git push)
