@@ -17,6 +17,8 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[Just a Little Undercurrent of Noy](https://github.com/hedgwhog/undercurrent-of-noy)** | Play a fishing ASCII text RPG, which has an unusual premise (trust).
 - **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store your photos/videos, for a later download.
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
+- **[2Morse](https://github.com/hedgwhog/2Morse)** | ??? (more information soon)
+- **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon)
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. (I work on it once in a while)
 
 ### Currently maintaining:
