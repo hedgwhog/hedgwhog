@@ -28,22 +28,35 @@ const PROJECT_RE = new RegExp(
 );
 const GENERATED_RE = /<!-- langs:([^ ]+) -->/;
 
-async function getLanguages(repo) {
+async function api(path) {
   const headers = { Accept: "application/vnd.github+json" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
+  const res = await fetch(`https://api.github.com/repos/${OWNER}/${path}`, { headers });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+// Languages + the "Website" field from the repo's About section
+async function getRepo(repo) {
   try {
-    const res = await fetch(`https://api.github.com/repos/${OWNER}/${repo}/languages`, { headers });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    return await res.json(); // e.g. { JavaScript: 12345, CSS: 2345 }
+    const [langs, info] = await Promise.all([api(`${repo}/languages`), api(repo)]);
+    return { langs, homepage: (info.homepage || "").trim() };
   } catch (err) {
     console.warn(`! ${repo}: ${err.message} (keeping previous line)`);
     return null;
   }
 }
 
-function buildLine(repo, langs) {
+function buildLink(homepage) {
+  if (!homepage) return "";
+  const url = /^https?:\/\//i.test(homepage) ? homepage : `https://${homepage}`;
+  const label = url.replace(/^https?:\/\//i, "").replace(/\/$/, "");
+  return ` · <a href="${url}">${label}</a>`;
+}
+
+function buildLine(repo, { langs, homepage }) {
   const total = Object.values(langs).reduce((a, b) => a + b, 0);
-  if (!total) return null;
+  if (!total && !homepage) return null;
 
   const used = Object.entries(langs)
     .sort((a, b) => b[1] - a[1])
@@ -58,6 +71,8 @@ function buildLine(repo, langs) {
     html += `<img src="https://skillicons.dev/icons?i=${iconIds.join(",")}" height="${ICON_HEIGHT}" alt="${used.join(", ")}">`;
   }
   if (noIcon.length) html += ` <sub>${noIcon.join(" · ")}</sub>`;
+  html += buildLink(homepage);
+  html = html.replace(/^ · /, ""); // no leading dot when there are no icons
   if (!html) return null;
 
   return `  <br><!-- langs:${repo} -->${html}<!-- /langs -->`;
@@ -81,10 +96,10 @@ for (const line of lines) {
   const m = line.match(PROJECT_RE);
   if (!m) continue;
   const repo = m[1];
-  const langs = await getLanguages(repo);
-  const newLine = langs ? buildLine(repo, langs) : previous[repo.toLowerCase()];
+  const data = await getRepo(repo);
+  const newLine = data ? buildLine(repo, data) : previous[repo.toLowerCase()];
   if (newLine) out.push(newLine);
-  console.log(`✓ ${repo}${langs ? ": " + Object.keys(langs).join(", ") : ""}`);
+  if (data) console.log(`✓ ${repo}: ${Object.keys(data.langs).join(", ")} ${data.homepage}`);
 }
 
 const updated = out.join("\n");
