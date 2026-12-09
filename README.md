@@ -20,8 +20,9 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 <br><img src="https://skillicons.dev/icons?i=rust,html,bash" height="24"> &nbsp;<a href="https://2morse.hedgwhog.com"><img src="https://img.shields.io/badge/2morse.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. It does so by making weekly collages with the image you select, which get shared to your groupchat of choice. (I work on it once in a while)
 <br><img src="https://skillicons.dev/icons?i=php,css,js" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
-- **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
-- **[Safelab](https://github.com/hedgwhog/Safelab)** | ??? (more information soon)
+- **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon) 
+- **[Safelab](https://github.com/hedgwhog/Safelab)** | A place about awesome self and my creativity :). Closest thing I have currently as my *Portfolio*. (When finished)
+<br><img src="https://skillicons.dev/icons?i=ts,html,css,scss,vite" height="24"> &nbsp;<!-- <a href="https://safelab.hedgwhog.com"><img src="https://img.shields.io/badge/safelab.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a> -->
 
 <!-- - **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon) -->
 
@@ -37,7 +38,7 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[Archive / The Library](https://github.com/hedgwhog/TheLibrary)** | A showcase of my applications in an interactive library. (Maintained irregularly)
 <br><img src="https://skillicons.dev/icons?i=js,html" height="24"> &nbsp;<a href="https://hedgwhog.com"><img src="https://img.shields.io/badge/hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Neocity-li](https://github.com/hedgwhog/Neocity-li)** | An evocative city inspired by the game "Stray".
-<br><img src="https://skillicons.dev/icons?i=sass,css,js,threejs,html" height="24"> &nbsp;<a href="https://neocity.hedgwhog.com"><img src="https://img.shields.io/badge/neocity.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=sass,css,js,threejs,html,vite" height="24"> &nbsp;<a href="https://neocity.hedgwhog.com"><img src="https://img.shields.io/badge/neocity.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[LgDeck](https://github.com/hedgwhog/LgDeck)** | A flashcard application designed to learn your language of choice. 
 <br><img src="https://skillicons.dev/icons?i=ts,css,js,html" height="24"> &nbsp;<a href="https://lgdeck.hedgwhog.com"><img src="https://img.shields.io/badge/lgdeck.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Nen](https://github.com/hedgwhog/nen)** | Roll your own nen attribute from the manga/anime "HxH".
