@@ -35,7 +35,7 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 
 ### Finished developing:
 - **[Neocity-li](https://github.com/hedgwhog/Neocity-li)** | An evocative city inspired by the game "Stray".
-<br><img src="https://skillicons.dev/icons?i=sass,css,js,html" height="24"> &nbsp;<a href="https://neocity.hedgwhog.com"><img src="https://img.shields.io/badge/neocity.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=sass,css,js,threejs,html" height="24"> &nbsp;<a href="https://neocity.hedgwhog.com"><img src="https://img.shields.io/badge/neocity.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Nen](https://github.com/hedgwhog/nen)** | Roll your own nen attribute from the manga/anime "HxH".
 <br><img src="https://skillicons.dev/icons?i=ts,css,html" height="24"> &nbsp;<a href="https://nen.hedgwhog.com"><img src="https://img.shields.io/badge/nen.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Cursor](https://github.com/hedgwhog/Cursor)** | Experiment with different cursor settings and feelings.
