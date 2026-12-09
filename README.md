@@ -30,6 +30,8 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 <br><img src="https://skillicons.dev/icons?i=php,js,css,sass" height="24"> &nbsp;<a href="https://photostash.hedgwhog.com"><img src="https://img.shields.io/badge/photostash.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
 <br><img src="https://skillicons.dev/icons?i=js,php,css" height="24"> &nbsp;<a href="https://index.hedgwhog.com"><img src="https://img.shields.io/badge/index.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+- **[Redirect Portal](https://github.com/hedgwhog/Redirect-portal)** | Application used for if I refactor website, and help guiding users to the new URL.
+<br><img src="https://skillicons.dev/icons?i=html" height="24"> &nbsp;<!-- <a href="https://hedgwhog.com"><img src="https://img.shields.io/badge/hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a> -->
 
 ### Finished developing:
 - **[Archive / The Library](https://github.com/hedgwhog/TheLibrary)** | A showcase of my applications in an interactive library. (Maintained irregularly)
