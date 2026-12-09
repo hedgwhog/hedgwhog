@@ -21,9 +21,11 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
 - **[2Morse](https://github.com/hedgwhog/2Morse)** | A small application where you can send messages in morse code to a forum, which is hidden by a *fake* notes app. Made so you can connect with others online in secret :).
 <br><img src="https://skillicons.dev/icons?i=rust,html,bash" height="24"> &nbsp;<a href="https://2morse.hedgwhog.com"><img src="https://img.shields.io/badge/2morse.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
-- **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon)
+- **[Safelab](https://github.com/hedgwhog/Safelab)** | ??? (more information soon)
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. It does so by making weekly collages with the image you select, which get shared to your groupchat of choice. (I work on it once in a while)
 <br><img src="https://skillicons.dev/icons?i=php,css,js" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+
+<!-- - **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon) -->
 
 ### Currently maintaining:
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
