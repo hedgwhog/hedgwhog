@@ -59,6 +59,8 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[Azurae](https://github.com/hedgwhog/Azurae)** | Low effort page for a myth I wrote (unfinished).
 <br><img src="https://skillicons.dev/icons?i=html,css,js" height="24"> &nbsp;<a href="https://azurae.hedgwhog.com"><img src="https://img.shields.io/badge/azurae.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 
+###### **You should be seeing: Languages & Stats. If not, please refresh the page!**
+
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-eight-lime-n2fukqtlj4.vercel.app/api/top-langs-ascii?username=hedgwhog&langs_count=8&theme=dark&v=6">
