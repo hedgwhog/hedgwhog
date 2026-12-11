@@ -19,18 +19,18 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[2Morse](https://github.com/hedgwhog/2Morse)** | A small application where you can send messages in morse code to a forum, which is hidden by a *fake* notes app. Made so you can connect with others online in secret :).
 <br><img src="https://skillicons.dev/icons?i=rust,html,bash" height="24"> &nbsp;<a href="https://2morse.hedgwhog.com"><img src="https://img.shields.io/badge/2morse.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. It does so by making weekly collages with the image you select, which get shared to your groupchat of choice. (I work on it once in a while)
-<br><img src="https://skillicons.dev/icons?i=php,css,js" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=php,css,js,sqlite" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Safelab](https://github.com/hedgwhog/Safelab)** | A place about my awesome self and my creativity :). Closest thing I have currently as my *Portfolio*. (When finished)
-<br><img src="https://skillicons.dev/icons?i=ts,html,css,scss,vite" height="24"> &nbsp;<a href="https://safelab.hedgwhog.com"><img src="https://img.shields.io/badge/safelab.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=ts,html,css,scss,vite,sqlite" height="24"> &nbsp;<a href="https://safelab.hedgwhog.com"><img src="https://img.shields.io/badge/safelab.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon) 
 
 <!-- - **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon) -->
 
 ### Currently maintaining:
 - **[PhotoStash](https://github.com/hedgwhog/PhotoStash)** | Use PhotoStash to store photos/videos/voice notes, for a later download. You can upload existing content, or make new ones with the *camera* feature.
-<br><img src="https://skillicons.dev/icons?i=php,js,css,sass" height="24"> &nbsp;<a href="https://photostash.hedgwhog.com"><img src="https://img.shields.io/badge/photostash.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=php,js,css,sass,sqlite" height="24"> &nbsp;<a href="https://photostash.hedgwhog.com"><img src="https://img.shields.io/badge/photostash.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Index](https://github.com/hedgwhog/index)** | An agenda (with to do and bucket list) application I developed for my personal use.
-<br><img src="https://skillicons.dev/icons?i=js,php,css" height="24"> &nbsp;<a href="https://index.hedgwhog.com"><img src="https://img.shields.io/badge/index.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=js,php,css,sqlite" height="24"> &nbsp;<a href="https://index.hedgwhog.com"><img src="https://img.shields.io/badge/index.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Redirect Portal](https://github.com/hedgwhog/Redirect-portal)** | Application used for if I refactor website, and help guiding users to the new URL.
 <br><img src="https://skillicons.dev/icons?i=html" height="24"> &nbsp;<!-- <a href="https://hedgwhog.com"><img src="https://img.shields.io/badge/hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a> -->
 
@@ -38,17 +38,17 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 - **[Archive / The Library](https://github.com/hedgwhog/TheLibrary)** | A showcase of my applications in an interactive library. (Maintained irregularly)
 <br><img src="https://skillicons.dev/icons?i=js,html" height="24"> &nbsp;<a href="https://hedgwhog.com"><img src="https://img.shields.io/badge/hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Neocity-li](https://github.com/hedgwhog/Neocity-li)** | An evocative city inspired by the game "Stray".
-<br><img src="https://skillicons.dev/icons?i=sass,css,js,threejs,html,vite" height="24"> &nbsp;<a href="https://neocity.hedgwhog.com"><img src="https://img.shields.io/badge/neocity.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=sass,css,js,threejs,html,vite,react" height="24"> &nbsp;<a href="https://neocity.hedgwhog.com"><img src="https://img.shields.io/badge/neocity.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[LgDeck](https://github.com/hedgwhog/LgDeck)** | A flashcard application designed to learn your language of choice. 
-<br><img src="https://skillicons.dev/icons?i=ts,css,js,html" height="24"> &nbsp;<a href="https://lgdeck.hedgwhog.com"><img src="https://img.shields.io/badge/lgdeck.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=ts,css,js,html,sqlite" height="24"> &nbsp;<a href="https://lgdeck.hedgwhog.com"><img src="https://img.shields.io/badge/lgdeck.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Nen](https://github.com/hedgwhog/nen)** | Roll your own nen attribute from the manga/anime "HxH".
-<br><img src="https://skillicons.dev/icons?i=ts,css,html" height="24"> &nbsp;<a href="https://nen.hedgwhog.com"><img src="https://img.shields.io/badge/nen.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=ts,css,html,vite" height="24"> &nbsp;<a href="https://nen.hedgwhog.com"><img src="https://img.shields.io/badge/nen.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Cursor](https://github.com/hedgwhog/Cursor)** | Experiment with different cursor settings and feelings.
 <br><img src="https://skillicons.dev/icons?i=js,css,html" height="24"> &nbsp;<a href="https://cursor.hedgwhog.com"><img src="https://img.shields.io/badge/cursor.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Zombie-Slayer-Shooter-5000](https://github.com/hedgwhog/Zombie-Slayer-Shooter-5000)** | A fun (but complicated) browser game developed during a Make-A-Thon.
-<br><img src="https://skillicons.dev/icons?i=php,js,css,html" height="24"> &nbsp;<a href="https://gamblingrpg.hedgwhog.com"><img src="https://img.shields.io/badge/gamblingrpg.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=php,js,css,html,sqlite" height="24"> &nbsp;<a href="https://gamblingrpg.hedgwhog.com"><img src="https://img.shields.io/badge/gamblingrpg.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Ikea Rooms](https://github.com/hedgwhog/Ikea-rooms)** | Play party games based of an Ikea with friends.
-<br><img src="https://skillicons.dev/icons?i=js,css" height="24"> &nbsp;<a href="https://ikea.hedgwhog.com"><img src="https://img.shields.io/badge/ikea.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+<br><img src="https://skillicons.dev/icons?i=js,css,vercel,react,vite" height="24"> &nbsp;<a href="https://ikea.hedgwhog.com"><img src="https://img.shields.io/badge/ikea.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 
 ### Miscellaneous:
 - **[Portfolio](https://github.com/hedgwhog/portfolio)** | My interactive unusual portfolio site focussed on discovering a story (unfinished & outdated).
