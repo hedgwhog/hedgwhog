@@ -20,7 +20,7 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 <br><img src="https://skillicons.dev/icons?i=rust,html,bash" height="24"> &nbsp;<a href="https://2morse.hedgwhog.com"><img src="https://img.shields.io/badge/2morse.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. It does so by making weekly collages with the image you select, which get shared to your groupchat of choice. (I work on it once in a while)
 <br><img src="https://skillicons.dev/icons?i=php,css,js,sqlite" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
-- **[Safelab](https://github.com/hedgwhog/Safelab)** | A place about my awesome self and my creativity :). Closest thing I have currently as my *Portfolio*. (When finished)
+- **[Safelab](https://github.com/hedgwhog/Safelab)** | A place about my awesome self and my creativity :). Closest thing I have currently as my *Portfolio*.
 <br><img src="https://skillicons.dev/icons?i=ts,html,css,scss,vite,sqlite" height="24"> &nbsp;<a href="https://safelab.hedgwhog.com"><img src="https://img.shields.io/badge/safelab.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon) 
 
