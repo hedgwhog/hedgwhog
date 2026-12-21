@@ -18,9 +18,10 @@ For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmai
 <br><img src="https://skillicons.dev/icons?i=js,html,css" height="24"> &nbsp;<a href="https://undercurrent.hedgwhog.com"><img src="https://img.shields.io/badge/undercurrent.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[LYPMY](https://github.com/hedgwhog/LYPMY)** | A platform chat app that focusses on weekly interactions. It does so by making weekly collages with the image you select, which get shared to your groupchat of choice. (I work on it once in a while)
 <br><img src="https://skillicons.dev/icons?i=php,css,js,sqlite" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
+- **[Polyoky](https://github.com/hedgwhog/Polyoky)** | Karaoke platform connected to Spotify, in what you can split up the lyrics for duets.
+<br><img src="https://skillicons.dev/icons?i=html,css,ts,react,vite,js" height="24"> &nbsp;<a href="https://lypmy.hedgwhog.com"><img src="https://img.shields.io/badge/lypmy.hedgwhog.com-242938?style=flat&logo=googlechrome&logoColor=white" height="24"></a>
 - **[Log.arg](https://github.com/hedgwhog/Log.arg)** | ??? (more information soon) 
 - **[Project: Mirage](https://github.com/hedgwhog/project-mirage)** | ??? (more information soon)
-- **[Polyoky](https://github.com/hedgwhog/)** | ??? (more information soon) 
 
 <!-- - **[Fondness](https://github.com/hedgwhog/Fondness)** | ??? (more information soon) -->
 
