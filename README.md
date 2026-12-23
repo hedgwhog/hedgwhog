@@ -1,16 +1,16 @@
-<!-- ## hi hi hi, I'm Hedgwhog
+## hi hi hi, I'm Hedgwhog
 
-Feel free to call me hedge or hedgie, since it could be confusing how to pronounce my name. My name was originally a typo anyway. -->
-
-Hi,
+Feel free to call me hedge or hedgie, since it could be confusing how to pronounce my name. My name was originally a typo anyway.
 
 I work mostly on unusual static applications and ASCII related things. I like building non-corporate designs, with a focus on UX. For me, the most important aspect of an application, is to give users a lovely experience.
 
 Studying Creative Software Development at Graphic Lyceum Rotterdam, in my senior year. 
 
-Looking for an on-site internship (Feb–June 2027) and open to relocating anywhere. Reach out this [email](mailto:lucasbouwmeester@gmail.com) for related opportunities. 
+For work opportunities inquires, contact me on this [email](mailto:lucasbouwmeester@gmail.com). For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmail.com).
 
-For all other inquiries, you can contact me on this [email](mailto:hedgwhog@gmail.com).
+On vacation from 24-12-2026 -> 10-01-2027. You may expect close to 0 activity. 
+
+
 
 <!-- ###### **I host (most) of my applications. Check the repo for the url.** -->
 ### Currently developing:
